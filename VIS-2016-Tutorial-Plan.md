@@ -1,5 +1,3 @@
-Welcome to the VIS2016-Tutorial wiki!
-
 Our current plan:
 
 Jun's topic will be expressive flow field exploration. He will start from a unifed framework that automatically selects best streamlines to display and selects best viewpoint to observe them at the same time. Then, he will discuss three interactive techniques to explore flow fields: a deformation framework to achieve focus+context effect, a graph-based technique to capture the relations among streamlines and spatial regions, and a vocabulary approach to query flow patterns in textual manner. These topics are discussed in the following papers:
