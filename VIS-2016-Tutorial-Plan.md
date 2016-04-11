@@ -1,4 +1,4 @@
-Our current plan:
+## Tao Jun
 
 Jun's topic will be expressive flow field exploration. He will start from a unifed framework that automatically selects best streamlines to display and selects best viewpoint to observe them at the same time. Then, he will discuss three interactive techniques to explore flow fields: a deformation framework to achieve focus+context effect, a graph-based technique to capture the relations among streamlines and spatial regions, and a vocabulary approach to query flow patterns in textual manner. These topics are discussed in the following papers:
 
@@ -11,6 +11,8 @@ Jun Tao, Chaoli Wang, Ching-Kuang Shene, and Seung Hyun Kim, "A Deformation Fram
 Jun Ma, Chaoli Wang, and Ching-Kuang Shene, "FlowGraph: A Compound Hierarchical Graph for Flow Field Exploration." Proceedings of IEEE Pacific Visualization Symposium, Sydney, Australia, pp.233-240, Feb 2013. 
 
 Jun Tao, Jun Ma, Chaoli Wang, and Ching-Kuang Shene, "A Unified Approach to Streamline Selection and Viewpoint Selection for 3D Flow Visualization." IEEE Transactions on Visualization and Computer Graphics 19(3):393–406, Mar 2013.
+
+## Hanqi Guo
 
 Hanqi would like to cover the topics on theories and scalability issues in ensemble and uncertain flow visualization. On one hand, we must redefine features in flow visualization, such as FTLE and LCS, for ensemble and uncertain flows. On the other hand, we have to scale up for the ensemble and uncertain flow analysis with supercomputers. We are going to review the literatures on this topic and present our recent studies, such as: 
 
