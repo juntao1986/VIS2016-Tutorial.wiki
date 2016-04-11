@@ -10,9 +10,11 @@ Jun's topic will be expressive flow field exploration. He will start from a unif
 
 ## Hanqi Guo
 
-Hanqi would like to cover the topics on theories and scalability issues in ensemble and uncertain flow visualization. On one hand, we must redefine features in flow visualization, such as FTLE and LCS, for ensemble and uncertain flows. On the other hand, we have to scale up for the ensemble and uncertain flow analysis with supercomputers. We are going to review the literatures on this topic and present our recent studies, such as: 
+[Hanqi Guo](http://www.mcs.anl.gov/~hguo/) is a postdoctoral researcher in Argonne National Laboratory.  His research interests are mainly on large-scale scientific data visualization, ensemble simulation data visualization, and volume visualization. 
 
- - Hanqi Guo, Wenbin He, Tom Peterka, Han-Wei Shen, Scott M. Collis, and Jonathan J. Helmus, “Finite-Time Lyapunov Exponents and Lagrangian Coherent Structures in Uncertain Unsteady Flows.” IEEE Transactions on Visualization and Computer Graphics, 2016, to appear. 
- - Richen Liu, Hanqi Guo, Jiang Zhang, and Xiaoru Yuan, “Comparative Visualization of Vector Field Ensembles Based on Longest Common Subsequence.” In Proceedings of IEEE Pacific Visualization Symposium (PacificVis '16), Taipei, Apr. 12-15, 2016, to appear. 
- - Hanqi Guo, Jiang Zhang, Richen Liu, Lu Liu, Xiaoru Yuan, Jian Huang, Xiangfei Meng, and Jingshan Pan, “Advection-based Sparse Data Management for Visualizing Unsteady Flow.” IEEE Transactions on Visualization and Computer Graphics (SciVis '14), 20(12):2555-2564, 2014.
- - Hanqi Guo, Xiaoru Yuan, Jian Huang, and Xiaomin Zhu, “Coupled Ensemble Flow Line Advection and Analysis.” IEEE Transactions on Visualization and Computer Graphics, 19(12):2733-2742, 2013.
+In this tutorial, he would like to cover the topics on theories and scalability issues in ensemble and uncertain flow visualization. On one hand, we must redefine features in flow visualization, such as FTLE and LCS, for ensemble and uncertain flows. On the other hand, we have to scale up for the ensemble and uncertain flow analysis with supercomputers. We are going to review the literatures on this topic and present our recent studies, such as: 
+
+ - H. Guo, W. He, T. Peterka, H.-W. Shen, S. M. Collis, and J. J. Helmus, “Finite-Time Lyapunov Exponents and Lagrangian Coherent Structures in Uncertain Unsteady Flows.” IEEE TVCG, 2016, to appear.
+ - R. Liu, H. Guo, J. Zhang, and X. Yuan, “Comparative Visualization of Vector Field Ensembles Based on Longest Common Subsequence.” In Proc. IEEE PacificVis '16, to appear. 
+ - H. Guo, J. Zhang, R. Liu, L. Liu, X. Yuan, J. Huang, X. Meng, and J. Pan, “Advection-based Sparse Data Management for Visualizing Unsteady Flow.” IEEE TVCG, 20(12):2555-2564, 2014.
+ - H. Guo, X. Yuan, J. Huang, and X. Zhu, “Coupled Ensemble Flow Line Advection and Analysis.” IEEE TVCG, 19(12):2733-2742, 2013.
