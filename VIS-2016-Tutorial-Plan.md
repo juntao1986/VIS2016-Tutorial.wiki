@@ -20,3 +20,7 @@ In this tutorial, he would like to cover the topics on theories and scalability 
  - R. Liu, H. Guo, J. Zhang, and X. Yuan, “Comparative Visualization of Vector Field Ensembles Based on Longest Common Subsequence.” In Proc. IEEE PacificVis '16, to appear. 
  - H. Guo, J. Zhang, R. Liu, L. Liu, X. Yuan, J. Huang, X. Meng, and J. Pan, “Advection-based Sparse Data Management for Visualizing Unsteady Flow.” IEEE TVCG, 20(12):2555-2564, 2014.
  - H. Guo, X. Yuan, J. Huang, and X. Zhu, “Coupled Ensemble Flow Line Advection and Analysis.” IEEE TVCG, 19(12):2733-2742, 2013.
+
+## Bei Wang
+
+[Bei Wang](http://www.sci.utah.edu/~beiwang/) is a Research Computer Scientist at the Scientific Computing and Imaging Institute, University of Utah. Her main research interests lie in the theoretical, algorithmic, and application aspects of data analysis and data visualization, with a focus on topological techniques. She is also interested in computational biology and bioinformatics, machine learning and data mining.
