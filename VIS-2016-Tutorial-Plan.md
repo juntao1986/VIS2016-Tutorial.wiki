@@ -24,3 +24,14 @@ In this tutorial, he would like to cover the topics on theories and scalability 
 ## Bei Wang
 
 [Bei Wang](http://www.sci.utah.edu/~beiwang/) is a Research Computer Scientist at the Scientific Computing and Imaging Institute, University of Utah. Her main research interests lie in the theoretical, algorithmic, and application aspects of data analysis and data visualization, with a focus on topological techniques. She is also interested in computational biology and bioinformatics, machine learning and data mining.
+
+## Tino Weinkauf
+[Tino Weinkauf](http://www.csc.kth.se/~weinkauf/) is the Chair of Visualization at KTH Stockholm. His current research interests focus on flow analysis, discrete topological methods,and information visualization.
+
+He will reviews method that build on a spatio-temporal concept where the temporal dimension is treated on equal footing with the spatial dimensions. This means, an n-dimensional unsteady flow is analyzed as a (n+1)-dimensional steady flow. This has led to a number of powerful analysis and visualization methods in the last decade such as Feature Flow Fields, Swirling Motion Cores, Streak Lines as Tangent Curves, and more. The talk will cover the range from theoretical foundations to the applications on real data.
+
+- T. Weinkauf, J. Sahner, H. Theisel, and H.-C. Hege, “Cores ofswirling particle motion in unsteady flows,”IEEE Transactionson Visualization and Computer Graphics (Proceedings Visual-ization 2007), vol. 13, no. 6, pp. 1759–1766, Nov. 2007.
+- T. Weinkauf, H.-C. Hege, and H. Theisel, “Advected tangentcurves:  A  general  scheme  for  characteristic  curves  of  flowfields,”Computer Graphics Forum (Proc. Eurographics), vol.31, no. 2, pp. 825–834, May 2012.
+- T. Weinkauf and H. Theisel, “Streak lines as tangent curves ofa derived vector field,”IEEE Transactions on Visualization andComputer Graphics (Proceedings Visualization 2010), vol. 16,no. 6, pp. 1225–1234, Nov. 2010, Received the Vis 2010 BestPaper Award.
+- T. Weinkauf, H. Theisel, A. Van Gelder, and A. Pang, “StableFeature Flow Fields,”IEEE Transactions on Visualization andComputer Graphics, vol. 17, no. 6, pp. 770–780, Jun. 2011.
+- T. Stter, T. Weinkauf, H.-P. Seidel, and H. Theisel, “Implicitintegral surfaces,” inProc. Vision, Modeling and Visualization,Magdeburg, Germany, Nov. 2012, pp. 127–134.
