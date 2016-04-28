@@ -50,4 +50,4 @@ He will review method that build on a spatio-temporal concept where the temporal
 - T. Weinkauf, H.-C. Hege, and H. Theisel, “Advected tangentcurves: A general scheme for characteristic curves of  flowfields.” Computer Graphics Forum (Proc. Eurographics), vol.31, no. 2, pp. 825–834, May 2012.
 - T. Weinkauf and H. Theisel, “Streak lines as tangent curves ofa derived vector field.” IEEE Transactions on Visualization and Computer Graphics (Proceedings Visualization 2010), vol. 16,no. 6, pp. 1225–1234, Nov. 2010, Received the Vis 2010 BestPaper Award.
 - T. Weinkauf, H. Theisel, A. Van Gelder, and A. Pang, “StableFeature Flow Fields.” IEEE Transactions on Visualization andComputer Graphics, vol. 17, no. 6, pp. 770–780, Jun. 2011.
-- T. Stter, T. Weinkauf, H.-P. Seidel, and H. Theisel, “Implicitintegral surfaces.” in Proc. Vision, Modeling and Visualization, Magdeburg, Germany, Nov. 2012, pp. 127–134.
+- T. Stter, T. Weinkauf, H.-P. Seidel, and H. Theisel, “Implicitintegral surfaces.” in Proceedings of Vision, Modeling and Visualization, Magdeburg, Germany, Nov. 2012, pp. 127–134.
