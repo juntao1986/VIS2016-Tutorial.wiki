@@ -37,9 +37,7 @@ Best Paper). IEEE Transactions on Visualization and Computer Graphics (TVCG), ac
 
 - P. Skraba and B. Wang, "Interpreting Feature Tracking Through the Lens of Robustness.", Topological Methods in Data Analysis and Visualization III: Theory, Algorithms, and Applications, pages 19-38, 2014.
 
-5. Visualizing Robustness of Critical Points for 2D Time-Varying Vector Fields.
-Bei Wang, Paul Rosen, Primoz Skraba, Harsh Bhatia and Valerio Pascucci.
-Computer Graphics Forum (CGF), 32(2), pages 221-230, 2013.
+- B. Wang, P. Rosen, P. Skraba, H. Bhatia and V. Pascucci, "Visualizing Robustness of Critical Points for 2D Time-Varying Vector Fields." Computer Graphics Forum (CGF), 32(2), pages 221-230, 2013.
 
 ## Tino Weinkauf
 [Tino Weinkauf](http://www.csc.kth.se/~weinkauf/) is the Chair of Visualization at KTH Stockholm. His current research interests focus on flow analysis, discrete topological methods,and information visualization.
